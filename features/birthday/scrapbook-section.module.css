@@ -1,0 +1,143 @@
+.scrapbook { position: relative; overflow: clip; background: #f3eadf; color: #492a37; font-family: var(--birthday-editorial), Georgia, serif; }
+.scrapbook::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; background: url('/birthday/paper-grain.svg') repeat; background-size: 210px; opacity: .32; mix-blend-mode: multiply; }
+.intro { position: relative; min-height: 58svh; padding: clamp(7rem, 12svh, 11rem) clamp(1.5rem, 8vw, 9rem) 5rem; overflow: hidden; }
+.eyebrow { position: relative; z-index: 2; margin: 0 0 1.7rem; color: #925971; font: 600 .68rem/1.4 var(--font-body), Arial, sans-serif; letter-spacing: .27em; text-transform: uppercase; }
+.intro h2 { position: relative; z-index: 2; max-width: min(90vw, 1050px); margin: 0; font-size: clamp(5.2rem, 9.2vw, 11rem); line-height: .79; letter-spacing: -.06em; font-weight: 400; }
+.lineMask { display: block; overflow: hidden; }
+.lineMask > span { display: block; }
+.hint { position: relative; z-index: 2; margin: 2.2rem 0 0; color: #965b70; font: 400 clamp(1.7rem, 2.7vw, 2.7rem)/1 var(--birthday-script), cursive; transform: rotate(-3deg); }
+.introFlower { position: absolute; z-index: 1; width: clamp(160px, 19vw, 300px); aspect-ratio: 2/3; right: 1%; top: 9%; opacity: .43; transform: rotate(19deg); }
+.introFlower img, .secretFlower img { object-fit: cover; mix-blend-mode: multiply; }
+.field { position: relative; min-height: 1900px; height: 200svh; isolation: isolate; }
+.fieldRule { position: absolute; top: 0; bottom: 5%; left: 50%; width: 1px; background: #b89c9b24; pointer-events: none; }
+.object { position: absolute; display: block; padding: 0; border: 0; color: #492a37; background: transparent; text-align: center; transform: rotate(var(--angle)); transform-origin: center; cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: pan-y; will-change: transform, opacity; }
+.object:focus-visible { outline: 3px solid #702d46; outline-offset: 9px; }
+.object.dragging { z-index: 20 !important; cursor: grabbing; }
+.object0 { z-index: 3; top: 2%; left: 7%; width: clamp(225px, 22vw, 330px); }
+.object1 { z-index: 2; top: 4%; right: 10%; width: clamp(230px, 24vw, 355px); }
+.object2 { z-index: 4; top: 25%; left: 34%; width: clamp(195px, 17vw, 275px); }
+.object3 { z-index: 2; top: 29%; right: 6%; width: clamp(250px, 25vw, 385px); }
+.object4 { z-index: 3; top: 47%; left: 7%; width: clamp(240px, 25vw, 385px); }
+.object5 { z-index: 4; top: 50%; right: 12%; width: clamp(280px, 30vw, 450px); }
+.object6 { z-index: 2; top: 72%; left: 31%; width: clamp(220px, 22vw, 330px); }
+.object7 { z-index: 2; top: 75%; right: 7%; width: clamp(230px, 23vw, 350px); }
+.object8 { z-index: 5; top: 84%; left: 9%; width: clamp(175px, 16vw, 250px); }
+.polaroid { aspect-ratio: .83; perspective: 1000px; }
+.photo { aspect-ratio: .83; perspective: 1000px; }
+.polaroidInner { position: absolute; inset: 0; display: block; transform-style: preserve-3d; transition: transform .85s cubic-bezier(.22,1,.36,1), filter .4s ease; box-shadow: 0 18px 18px #34202d42; }
+.polaroid:hover .polaroidInner { box-shadow: 0 25px 22px #34202d56; }
+.dragging .polaroidInner, .dragging .contactSheet { box-shadow: 0 38px 24px #34202d66; }
+.open .polaroidInner { transform: rotateY(180deg); }
+.polaroidFront, .polaroidBack { position: absolute; inset: 0; display: block; backface-visibility: hidden; background: #fff9ef; box-shadow: inset 0 0 1px #9d7b75; }
+.polaroidFront { padding: 5% 5% 0; }
+.photoWindow { position: relative; display: block; width: 100%; height: 80%; overflow: hidden; background: #bcaca6; }
+.photoWindow img { object-fit: cover;  }
+.polaroidLabel { display: block; padding-top: 5%; color: #9c6873; font: 400 clamp(1.1rem, 1.9vw, 1.9rem)/1 var(--birthday-script), cursive; }
+.polaroidBack { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.1rem; padding: 12%; transform: rotateY(180deg); color: #702d46; font: 400 clamp(1.7rem, 2.8vw, 3rem)/1.08 var(--birthday-script), cursive; }
+.paperMark { color: #c4a477; font: 400 1rem/1 Georgia, serif; }
+.backLine { display: block; width: 45%; height: 1px; background: #c4a477; }
+.note { min-height: 200px; }
+.notePaper { position: relative; display: block; min-height: 200px; padding: 1.5rem; background: #f9f1e3; box-shadow: 0 19px 33px #4d34402d, inset 0 0 0 1px #d3b7ac77; clip-path: polygon(0 0, 98% 1%, 100% 12%, 99% 100%, 1% 99%); }
+.notePaper::before { content: ""; position: absolute; top: 49%; left: 0; right: 0; height: 1px; background: #bd9f9255; }
+.foldFace { position: relative; z-index: 2; display: flex; align-items: center; justify-content: center; gap: .8rem; width: 100%; min-height: 150px; padding: .5rem; color: #8a5970; font: 400 clamp(1.5rem, 2.3vw, 2.2rem)/1 var(--birthday-script), cursive; transform-origin: top; transition: transform .7s cubic-bezier(.22,1,.36,1), opacity .45s; backface-visibility: hidden; }
+.foldRule { width: 22px; height: 1px; background: #bc9d96; }
+.noteBody { position: absolute; inset: 0; display: grid; place-items: center; padding: 2rem; color: #702d46; font: 400 clamp(1.8rem, 2.8vw, 3rem)/1.08 var(--birthday-script), cursive; opacity: 0; transform: translateY(12px); transition: opacity .35s ease .1s, transform .6s ease; }
+.note.open .foldFace { transform: rotateX(-165deg); opacity: 0; }
+.note.open .noteBody { opacity: 1; transform: translateY(0); }
+.envelope { aspect-ratio: 1.42; perspective: 1000px; filter: drop-shadow(0 20px 18px #4d344042); }
+.miniEnvelope { position: absolute; inset: 0; display: block; transform-style: preserve-3d; }
+.envelopeBack { position: absolute; inset: 0; background: #d9b3ae; }
+.envelopePocket { position: absolute; z-index: 3; inset: 0; background: #eac9be; clip-path: polygon(0 14%, 50% 70%, 100% 14%, 100% 100%, 0 100%); box-shadow: inset 0 -7px 18px #ab797b42; }
+.envelopeFlap { position: absolute; z-index: 4; inset: 0; background: #f0d3c6; clip-path: polygon(0 0, 100% 0, 50% 67%); transform-origin: 50% 0; transition: transform .85s cubic-bezier(.22,1,.36,1); backface-visibility: hidden; }
+.envelopeSeal { position: absolute; z-index: 5; top: 54%; left: 50%; width: clamp(22px, 3vw, 35px); aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 50%; background: #702d46; box-shadow: inset 2px 2px 4px #d2929966, 0 3px 7px #4d253788; transition: opacity .25s ease, transform .6s ease; }
+.miniLetter { position: absolute; z-index: 2; inset: 10% 10% 8%; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: .5rem; padding: .7rem; background: #fff8ed; box-shadow: 0 4px 10px #4d253744; transition: transform .8s cubic-bezier(.22,1,.36,1); }
+.miniLetter span:first-child { font: 600 .55rem/1 var(--font-body), Arial, sans-serif; letter-spacing: .22em; text-transform: uppercase; color: #ac7b84; }
+.miniLetter span:last-child { max-width: 85%; color: #702d46; font: 400 clamp(1.3rem, 2vw, 2.1rem)/1 var(--birthday-script), cursive; opacity: 0; transition: opacity .3s ease .35s; }
+.envelope.open .envelopeFlap { transform: rotateX(175deg); }
+.envelope.open .miniLetter { transform: translateY(-38%); z-index: 4; }
+.envelope.open .miniLetter span:last-child { opacity: 1; }
+.envelope.open .envelopeSeal { opacity: 0; transform: translate(-50%, 20%) scale(.8); }
+.contact { aspect-ratio: .56; width: min(18vw,246px); top: 49%; }
+.contactSheet { position: absolute; inset: 0; display: flex; flex-direction: column; gap: .6rem; padding: 5%; background: #eee5d7; box-shadow: 0 20px 45px #4d344044; filter: drop-shadow(0 4px 5px #4d34402a); transition: filter .3s ease; }
+.contactTitle { display: flex; justify-content: space-between; color: #654352; font: 600 .58rem/1 var(--font-body), Arial, sans-serif; letter-spacing: .17em; text-transform: uppercase; }
+.contactTitle i { color: #a57677; font-style: normal; }
+.contactPhotos { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: .45rem; flex: 1; min-height: 0; }
+.contactFrame { position: relative; overflow: hidden; background: #b6a69e; }
+.contactFrame img { object-fit: cover;  }
+.contactMessage { display: block; min-height: 1.1rem; color: #935f6e; font: 400 clamp(1rem, 1.6vw, 1.6rem)/1 var(--birthday-script), cursive; }
+.secret { aspect-ratio: .85; }
+.secretPaper { position: absolute; inset: 0; display: flex; align-items: center; justify-content: end; flex-direction: column; padding: 10%; background: #e5d6c4; clip-path: polygon(0 0, 99% 1%, 100% 98%, 94% 100%, 4% 98%, 0 100%); box-shadow: 0 17px 36px #4d344044; }
+.secretFlower { position: absolute; top: 0; left: 19%; width: 64%; height: 70%; transform: rotate(8deg); transition: transform .7s ease; }
+.secretFlower img { mask-image: radial-gradient(ellipse 68% 68% at 50% 45%, #000 50%, transparent 100%); }
+.secretText { position: relative; z-index: 2; max-width: 95%; color: #815b65; font: 400 clamp(1.2rem, 1.8vw, 1.8rem)/1 var(--birthday-script), cursive; }
+.secret.open .secretFlower { transform: translateY(-13%) scale(.69) rotate(-14deg); }
+.secret.open .secretText { color: #702d46; }
+.transition { position: relative; height: 4rem; overflow: hidden; background: #f3eadf; }
+.transition::before { content: ""; position: absolute; top: -1px; left: -2%; width: 104%; height: 24px; background: #ebded2; clip-path: polygon(0 0, 4% 63%, 8% 44%, 12% 80%, 17% 40%, 23% 68%, 28% 38%, 34% 77%, 41% 35%, 47% 72%, 54% 42%, 62% 76%, 69% 38%, 76% 71%, 83% 43%, 90% 77%, 95% 48%, 100% 80%, 100% 0); }
+@media (max-width: 640px) {
+  .intro { min-height: 53svh; padding: 7rem 1.4rem 4rem; }
+  .eyebrow { font-size: .58rem; letter-spacing: .2em; }
+  .intro h2 { max-width: 96%; font-size: clamp(4.2rem, 16vw, 6.6rem); line-height: .83; }
+  .hint { max-width: 250px; margin-top: 2rem; font-size: 1.75rem; }
+  .introFlower { width: 130px; top: -3%; right: -4%; opacity: .34; }
+  .field { height: max(1950px,540vw); min-height: 0; }
+  .fieldRule { display: none; }
+  .object0 { top: 1%; left: 4%; width: 47vw; }
+  .object1 { top: 9%; right: 3%; width: 43vw; }
+  .object2 { top: 22%; right: 4%; width: 47vw; }
+  .object3 { top: 32%; left: 4%; width: 46vw; }
+  .object4 { top: 43%; left: 4%; width: 51vw; }
+  .object5 { top: 53%; right: 3%; width: min(48vw,195px); }
+  .object6 { top: 66%; left: 5%; width: 44vw; }
+  .object7 { top: 76%; right: 3%; width: 47vw; }
+  .object8 { top: 86%; left: 9%; width: 38vw; }
+  .note { min-height: 150px; }
+  .notePaper { min-height: 150px; padding: .8rem; }
+  .foldFace { min-height: 120px; font-size: 1.35rem; gap: .35rem; }
+  .foldRule { width: 12px; }
+  .noteBody { padding: 1rem; font-size: 1.55rem; }
+  .polaroidLabel { font-size: 1.1rem; }
+  .polaroidBack { font-size: 1.65rem; }
+  .miniLetter span:last-child { font-size: 1.25rem; }
+  .contactSheet { gap: .3rem; }
+  .contactPhotos { gap: .25rem; }
+  .contactTitle { font-size: .45rem; }
+  .contactMessage { font-size: 1.1rem; }
+  .secretText { font-size: 1.15rem; }
+  .transition { height: 3rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .polaroidInner, .foldFace, .noteBody, .envelopeFlap, .miniLetter, .envelopeSeal, .secretFlower { transition-duration: .01ms; }
+}
+.secretFlower img, .introFlower img { object-fit: contain; mask-image: none; }
+.object0, .object2 { aspect-ratio: .68; }
+.object { transition: scale .35s var(--ease-cinematic); }
+@media(hover:hover) and (pointer:fine) {
+  .object:hover { scale: 1.035; }
+}
+.object:active { scale: .98; }
+@media(max-width:640px) {
+  .object2 { left: auto; }
+  .object3 { right: auto; }
+  .object6 { top: 64%; }
+  .miniLetter { inset: 0 3%; padding: .3rem; }
+  .miniLetter span:last-child { max-width: 98%; font-size: 5.2vw; }
+  .intro { padding-block: 5rem 2rem; }
+  .intro h2 { font-size: 16vw; }
+  .hint { font-size: 1.5rem; }
+}
+@media(max-width:640px) {
+  .noteBody { font-size: min(5.3vw,22px); padding: .65rem; }
+  .polaroidBack { padding: 8%; gap: .5rem; font-size: 6vw; }
+  .object1 { top: 11%; }
+  .object3 { top: 33%; }
+  .object6 { top: 66%; }
+  .object7 { top: 78%; }
+}
+@media(min-width:641px) and (max-width:970px) {
+  .object2 { left: 13%; }
+  .object6 { left: 8%; }
+  .object8 { left: 43%; top: 86%; }
+  .contact { width: 26vw; }
+  .noteBody { font-size: 1.5rem; padding: 1rem; }
+}

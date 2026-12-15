@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local camera originals and retired sample assets
+/private/
+/public/imageandvideos/

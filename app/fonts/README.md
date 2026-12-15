@@ -1,0 +1,1 @@
+Local Latin variable font files used through `next/font/local` to keep builds independent of Google Fonts availability. Families: Cormorant Garamond, DM Sans, and Caveat. Source: Google Fonts / fonts.gstatic.com. These families are distributed under the SIL Open Font License; verify licensing when replacing font files.

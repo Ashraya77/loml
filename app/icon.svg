@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-32 -32 64 64">
+  <defs>
+    <path id="petal" d="M0 -7 Q-10 -20 0 -31 Q9 -21 0 -7Z"/>
+    <g id="pair"><use href="#petal"/><use href="#petal" transform="rotate(180)"/></g>
+    <g id="cross"><use href="#pair"/><use href="#pair" transform="rotate(90)"/></g>
+    <g id="flower"><use href="#cross"/><use href="#cross" transform="rotate(45)"/></g>
+  </defs>
+  <use href="#flower" fill="#b87831" transform="rotate(22.5) scale(.91)"/>
+  <use href="#flower" fill="#efbd62"/>
+  <circle r="11" fill="#582637" stroke="#db9b4b" stroke-width="2"/>
+  <circle r="6" fill="none" stroke="#cb9043" stroke-width="3" stroke-dasharray="1 2"/>
+</svg>

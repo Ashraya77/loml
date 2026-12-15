@@ -1,0 +1,60 @@
+.letterSection { position: relative; overflow: clip; color: #4b2c37; background: #f3eadf; font-family: var(--birthday-editorial), Georgia, serif; }
+.letterSection::before { content: ""; position: absolute; z-index: 4; inset: 0; pointer-events: none; background: url('/birthday/film-grain.svg') repeat; background-size: 210px; opacity: .1; mix-blend-mode: multiply; }
+.threshold { position: relative; display: flex; align-items: center; justify-content: center; padding: 2rem 0 0; }
+.threshold span { display: flex; align-items: center; gap: 1rem; color: #702d46; font: 600 .66rem/1.4 var(--font-body), Arial, sans-serif; letter-spacing: .34em; text-transform: uppercase; }
+.stage { position: relative; display: flex; flex-direction: column; min-height: 110svh; padding: 3.5rem clamp(1.5rem, 5vw, 6rem) 9rem; background: radial-gradient(ellipse at 24% 15%, #fffaf28a 0%, transparent 47%); }
+.paper { position: relative; z-index: 2; width: min(73vw, 940px); margin: 0 auto; padding: clamp(4rem, 8vw, 8rem) clamp(3.5rem, 10vw, 10rem) clamp(5rem, 8vw, 8rem); overflow: visible; background: #fbf5ea; box-shadow: 0 32px 65px #4a2f3433, 0 9px 19px #4a2f3424, inset 1px 0 #fffefa, inset -1px 0 #c9b9ab5c; clip-path: polygon(0 0, 99.8% 0.15%, 100% 99.75%, 1.2% 100%, 0 99.2%); transform-style: preserve-3d; }
+.paper::after { content: ""; position: absolute; z-index: 0; top: 0; bottom: 0; left: 49.5%; width: 1.2%; background: linear-gradient(90deg, transparent, #8e705413, #ffffff38, transparent); pointer-events: none; }
+.paperGrain { position: absolute; z-index: 0; inset: 0; pointer-events: none; background: url('/birthday/paper-grain.svg') repeat; background-size: 230px; opacity: .32; mix-blend-mode: multiply; }
+.paperFold { position: absolute; z-index: 5; top: 0; left: 0; width: 100%; height: 48%; visibility: hidden; opacity: 0; background: #efe3d3; box-shadow: 0 11px 18px #3d29302e, inset 0 -2px #af97874d; backface-visibility: hidden; transform-style: preserve-3d; }
+.paperFold::before { content: ""; position: absolute; inset: 0; background: url('/birthday/paper-grain.svg') repeat; background-size: 230px; opacity: .4; }
+.paperFold span { position: absolute; top: 55%; left: 50%; width: 26px; height: 26px; border: 1px solid #ba9a7e; transform: translate(-50%, -50%) rotate(45deg); opacity: .72; }
+.writing { position: relative; z-index: 1; max-width: 33rem; margin: 0 auto; }
+.salutation { margin: 0 0 3.1rem; color: #763b50; font: 400 clamp(3.1rem, 4.2vw, 4.6rem)/.9 var(--birthday-script), cursive; transform: rotate(-2deg); }
+.paragraphs { display: grid; gap: clamp(1.5rem, 3vw, 2.5rem); }
+.paragraphs p { margin: 0; font-size: clamp(1.7rem, 2.18vw, 2.28rem); line-height: 1.28; letter-spacing: -.025em; }
+.signature { margin: 4.2rem 0 0; color: #763b50; font: 400 clamp(3rem, 4vw, 4rem)/1 var(--birthday-script), cursive; transform: rotate(-3deg); }
+.photograph { position: absolute; z-index: 3; margin: 0; padding: 8px 8px 27px; background: #fff9ef; box-shadow: 0 17px 33px #4d34403d; }
+.photograph img { object-fit: cover; padding: 8px 8px 27px;  }
+.photographFirst { top: 13%; left: 3.5%; width: clamp(190px, 20vw, 295px); aspect-ratio: .82; transform: rotate(-8deg); }
+.photographSecond { top: 59%; right: 2.5%; width: clamp(205px, 22vw, 325px); aspect-ratio: 1.12; transform: rotate(7deg); }
+.flower { position: absolute; z-index: 3; left: 6%; top: 72%; width: clamp(150px, 16vw, 245px); aspect-ratio: 2/3; transform: rotate(-17deg); opacity: .66; }
+.flower img { object-fit: cover; mix-blend-mode: multiply; mask-image: radial-gradient(ellipse 65% 70% at 50% 50%, #000 48%, transparent 100%); }
+.postscript { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; padding: clamp(6rem, 12vw, 11rem) 1rem 0; text-align: center; }
+.postscript p { margin: 0 0 2.5rem; color: #8a5265; font: 400 clamp(2.4rem, 4vw, 4.3rem)/1 var(--birthday-script), cursive; transform: rotate(-2deg); }
+.postscript button { display: inline-flex; align-items: center; justify-content: center; gap: 2.5rem; min-height: 54px; padding: .6rem .1rem .8rem; border: 0; border-bottom: 1px solid #884c61; color: #5b2e42; background: transparent; cursor: pointer; font: 500 clamp(1.5rem, 2.4vw, 2.4rem)/1 var(--birthday-editorial), Georgia, serif; letter-spacing: -.02em; transition: gap .3s ease, color .3s ease; }
+.postscript button:hover { gap: 3rem; color: #8c475e; }
+.postscript button:focus-visible { outline: 2px solid #702d46; outline-offset: 7px; }
+.postscript button span:last-child { font: 400 1.2rem/1 var(--font-body), Arial, sans-serif; }
+.status { display: block; min-height: 1.5rem; margin-top: 1rem; color: #9d6876; font: 400 1.4rem/1.2 var(--birthday-script), cursive; }
+@media (max-width: 700px) {
+  .threshold span { font-size: .58rem; }
+  .stage { padding: 3.5rem 0 5rem; }
+  .paper { width: calc(100% - 24px); padding: 4rem clamp(1.5rem, 7vw, 3rem) 5rem; }
+  .paper::after { display: none; }
+  .writing { max-width: 29rem; }
+  .salutation { margin-bottom: 2.5rem; font-size: 3.1rem; }
+  .paragraphs { gap: 1.7rem; }
+  .paragraphs p { font-size: clamp(1.58rem, 6.2vw, 1.85rem); line-height: 1.29; }
+  .signature { margin-top: 3rem; font-size: 3.1rem; }
+  .photograph { position: relative; }
+  .photographFirst { align-self: flex-end; top: auto; left: auto; right: 7%; width: 38vw; margin: 0 0 -1.5rem; transform: rotate(7deg); }
+  .photographSecond { align-self: flex-start; top: auto; right: auto; left: 8%; width: 55vw; margin: -1rem 0 0; transform: rotate(-6deg); }
+  .flower { position: relative; align-self: flex-end; left: auto; top: auto; right: 6%; bottom: auto; width: 28vw; margin: -8rem 0 -3.5rem; }
+  .postscript { padding: 6.5rem 1.5rem 0; }
+  .postscript p { max-width: 17rem; font-size: 2.6rem; }
+  .postscript button { gap: 1.3rem; font-size: 1.9rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .postscript button { transition: none; }
+}
+.photographFirst, .photographSecond { aspect-ratio: .67; }
+.flower img { object-fit: contain; mask-image: none; }
+@media(min-width:701px) {
+  .photographFirst, .photographSecond { width: min(18vw,270px); }
+  .photographSecond { top: 46%; }
+  .flower { top: 60%; }
+}
+.threshold span::before, .threshold span::after { content: ""; width: 9vw; height: 1px; background: #c4a477; }
+.paragraphs p { line-height: 1.4; }
+.postscript button:active { scale: .97; }

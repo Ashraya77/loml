@@ -1,0 +1,4 @@
+.frame { object-position: var(--focus); }
+@media (max-width: 640px) {
+  .frame { object-position: var(--compact-focus); }
+}
